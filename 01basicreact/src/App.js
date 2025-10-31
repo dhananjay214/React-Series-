@@ -1,23 +1,16 @@
-import logo from './logo.svg';
-import './App.css';
+import Card from "./Components/Card";
+import { persons } from "./data/persons";
+import "./css-files/App.css"; // import the CSS file
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="app">
+      <h1 className="app-title">Hi, I am Dhananjay learning React 🚀</h1>
+      <div className="card-container">
+        {persons.map((person, index) => (
+          <Card key={index} name={person.name} marks={person.marks} />
+        ))}
+      </div>
     </div>
   );
 }

@@ -1,0 +1,39 @@
+.card {
+  width: 320px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  margin: 16px auto;
+  padding: 20px;
+  font-family: "Poppins", sans-serif;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.card-header {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #2d3436;
+  margin-bottom: 12px;
+  border-bottom: 2px solid #f1f2f6;
+  padding-bottom: 8px;
+}
+
+.card-body {
+  font-size: 1rem;
+  color: #636e72;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Optional: style Marks content if it's simple text or numbers */
+.card-body span,
+.card-body p {
+  color: #0984e3;
+  font-weight: 500;
+}
